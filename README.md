@@ -2,6 +2,8 @@
 
 This project uses modern Deep Learning (Long Short-Term Memory Neural Networks) to accurately forecast electricity demand. It ties historical energy load data with local weather components and national holidays to predict how much electricity the entire grid will need.
 
+Project Link: https://voltvision.streamlit.app/
+
 ---
 
 ## 🚀 Quick Start: How to Run the Project
